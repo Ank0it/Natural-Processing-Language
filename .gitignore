@@ -1,0 +1,132 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+*.whl
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Environment variables / secrets
+.env
+.env.local
+.env.*.local
+secrets.json
+
+# Logs and databases
+*.log
+logs/
+*.sqlite3
+*.db
+
+# Data, models, large files
+data/
+datasets/
+raw_data/
+processed_data/
+models/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.h5
+*.model
+*.safetensors
+
+# Caches for ML libs / datasets / huggingface
+.cache/
+transformers_cache/
+hf_cache/
+huggingface/
+datasets/
+~/.cache/huggingface
+
+# Large archives and bundles
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# Build artifacts for languages/tools that might appear
+node_modules/
+dist/
+build/
+
+# Local workspace/state
+.vscode-test/
+.idea/
+workspaceStorage/
+
+# Git LFS placeholder pattern (if using LFS, keep pointers only)
+# Add large binary patterns here if you track them with LFS, e.g.:
+# *.bin
+# *.pt
+
+# End of file
